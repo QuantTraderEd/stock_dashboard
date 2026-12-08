@@ -9,7 +9,7 @@ from bs4 import BeautifulSoup
 
 # 분석할 종목 리스트
 TICKERS = [
-    "NVDA", "AAPL", "MSFT", "GOOG", "AMZN", "META", "SPCX", "TSLA", "TSM", "AVGO",
+    "NVDA", "AAPL", "MSFT", "GOOG", "AMZN", "META", "SPCX", "TSLA", "ANT", "TSM", "AVGO",
     "ORCL", "NFLX", "PLTR", "CRWD", "ADBE", "NOW", "CRM", "APP", "SNOW", "DDOG", "NET",
     "AMD", "SKHY", "MU", "INTC", "SNDK",
     "ASML", "AMAT", "LRCX", "KLAC",
